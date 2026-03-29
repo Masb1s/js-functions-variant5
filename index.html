@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Система валідації</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Система валідації даних</h1>
+
+    <label>Username:</label>
+    <input id="username" type="text" placeholder="Наприклад: Максим">
+
+    <label>Age:</label>
+    <input id="age" type="text" placeholder="20">
+
+    <label>Role (admin/user/guest):</label>
+    <input id="role" type="text" placeholder="admin">
+
+    <label>Email:</label>
+    <input id="email" type="text" placeholder="example@gmail.com">
+
+    <label>Phone (+380...):</label>
+    <input id="phone" type="text" placeholder="+380501234567">
+
+    <button onclick="runValidation()">Перевірити</button>
+
+    <h2>Результат:</h2>
+    <pre id="output"></pre>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
